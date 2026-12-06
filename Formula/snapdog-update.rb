@@ -9,11 +9,11 @@ class SnapdogUpdate < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/SnapDogRocks/snapdog-os/releases/download/snapdog-update-v0.4.5/snapdog-update-v0.4.5-x86_64-apple-darwin.tar.gz"
-      sha256 "b0398c898f5903d1582afba889da8532f6cfdc4ed644965982500fae7324c234"
+      url "https://github.com/SnapDogRocks/snapdog-os/releases/download/snapdog-update-v0.5.0/snapdog-update-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9df5759335e8fc4b0fb3cadb26875315474c5422f51be9587a5025614f86380c"
     else
-      url "https://github.com/SnapDogRocks/snapdog-os/releases/download/snapdog-update-v0.4.5/snapdog-update-v0.4.5-aarch64-apple-darwin.tar.gz"
-      sha256 "ae83ffcaff829ce4386388d45db6f98970f292a0ab1b1c52b1e5a31b6304f9c8"
+      url "https://github.com/SnapDogRocks/snapdog-os/releases/download/snapdog-update-v0.5.0/snapdog-update-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "04677074e792e32447fd60e3271c5c0cedfd0dd65856d29c37f67b1981763d5a"
     end
   end
 
